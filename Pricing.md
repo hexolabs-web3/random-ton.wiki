@@ -64,4 +64,4 @@ Building for the TON ecosystem? Apply for a grant to offset costs:
 
 *Need custom volumes or enterprise terms? [Contact us](https://randomton.io/).*
 
-[**← Back to Main**](RandomTON)
+[**← Back to Main**](Home)
